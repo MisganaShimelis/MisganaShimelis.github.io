@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Misgana Shimelis – Software Developer</title>
+<meta name="claude:search" content="Editorial-style portfolio of Misgana Shimelis, a software developer and programming instructor. Paper-and-ink design with large serif type, an indexed project list, experience and education tables, and a draggable physics-based printed ID badge that updates as you scroll.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap">
+<style>
+:root{--paper:#efeae0;--ink:#121110;--mut:#6d675c;--acc:#e5421b;--rule:rgba(18,17,16,.9);--soft:rgba(18,17,16,.12);--serif:"Instrument Serif",Georgia,"Times New Roman",serif;--sans:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"DM Mono",ui-monospace,Menlo,Consolas,monospace;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#121110;--ink:#efeae0;--mut:#9d968a;--rule:rgba(239,234,224,.85);--soft:rgba(239,234,224,.14);color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#121110;--ink:#efeae0;--mut:#9d968a;--rule:rgba(239,234,224,.85);--soft:rgba(239,234,224,.14);color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 var(--sans);overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.5;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .45 0 0 0 0 .4 0 0 0 .08 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");z-index:60}
+a{color:inherit}
+.mono{font-family:var(--mono);font-size:.76rem;letter-spacing:.08em;text-transform:uppercase}
+#sp{position:fixed;top:env(safe-area-inset-top,0px);left:0;height:3px;width:0;background:var(--acc);z-index:70}
+.top{position:sticky;top:0;z-index:40;background:var(--paper);border-bottom:1px solid var(--rule);padding-top:env(safe-area-inset-top,0px)}
+.top div{max-width:1180px;margin:0 auto;padding:12px 24px;display:flex;gap:22px;align-items:center}
+.top .l{margin-right:auto;font-family:var(--serif);font-size:1.4rem;text-transform:none;letter-spacing:0}
+.top a{text-decoration:none}.top a:hover{color:var(--acc)}
+.top .dot{width:8px;height:8px;border-radius:50%;background:var(--acc);display:inline-block;margin-right:8px;animation:p 2s infinite}
+@keyframes p{50%{opacity:.25}}
+@media(max-width:700px){.top .h{display:none}}
+.layout{max-width:1180px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:56px}
+.left section{padding:84px 0 56px;border-bottom:1px solid var(--soft)}
+.left section:first-child{border:0;padding-top:48px;min-height:calc(100vh - 54px);display:flex;flex-direction:column;justify-content:center}
+.lab{display:flex;gap:14px;color:var(--mut);margin-bottom:26px}.lab b{color:var(--acc);font-weight:500}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(3.4rem,9.4vw,7.6rem);line-height:.92;letter-spacing:-.035em;margin:0 0 30px}
+h1 em{color:var(--acc);font-style:italic}
+.mask{display:block;overflow:hidden;padding:.05em 0 .14em;margin-bottom:-.12em}.mask>span{display:block;transform:translateY(105%);animation:up 1s cubic-bezier(.2,.8,.1,1) forwards}
+@keyframes up{to{transform:none}}
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:28px;border-top:1px solid var(--rule);padding-top:18px}
+.intro p{margin:0;font-size:1.06rem}.intro .mono{color:var(--mut)}
+.ty{font-family:var(--serif);font-size:1.7rem;font-style:italic;min-height:1.3em}.ty::after{content:"_";color:var(--acc);animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.btns{margin-top:30px;display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border:1px solid var(--rule);background:var(--paper);color:var(--ink);text-decoration:none;font-family:var(--mono);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;box-shadow:4px 4px 0 var(--ink);transition:transform .15s,box-shadow .15s,background .15s,color .15s;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.btn::after{content:"\2192";font-size:1rem;transition:transform .2s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}.btn:hover::after{transform:translateX(3px)}
+.btn:active{transform:translate(3px,3px);box-shadow:0 0 0 var(--ink)}
+.btn.f{background:var(--acc);color:#fff;border-color:var(--ink)}
+.btn.d::after{content:"\2193"}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+@media(max-width:520px){.btns{flex-direction:column}.btn{justify-content:space-between;width:100%}}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(2.4rem,6vw,4.4rem);line-height:.98;letter-spacing:-.025em;margin:0 0 34px}
+h2 em{color:var(--acc)}
+.row{display:grid;grid-template-columns:96px 1fr auto;gap:18px;align-items:baseline;border-top:1px solid var(--rule);padding:22px 0;text-decoration:none;position:relative;transition:padding .3s}
+.row:last-child{border-bottom:1px solid var(--rule)}
+a.row:hover{padding-left:16px;background:linear-gradient(var(--soft),var(--soft))}a.row:hover .arr{transform:translate(4px,-4px);color:var(--acc)}
+.row .k{color:var(--mut)}.row h3{font-family:var(--serif);font-weight:400;font-size:1.9rem;line-height:1.1;margin:0 0 6px}
+.row p{margin:0;color:var(--mut);font-size:.98rem;max-width:56ch}.row .tg{margin-top:10px;color:var(--mut)}
+.arr{font-family:var(--serif);font-size:2rem;transition:transform .25s,color .25s}
+.sk{display:grid;grid-template-columns:150px 1fr;gap:18px;border-top:1px solid var(--rule);padding:18px 0}.sk:last-child{border-bottom:1px solid var(--rule)}
+.sk .mono{color:var(--mut);padding-top:6px}.sk p{margin:0;font-family:var(--serif);font-size:1.9rem;line-height:1.2}.sk p i{color:var(--acc);font-style:normal;padding:0 .25em}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}.rv.on{opacity:1;transform:none}
+.cta{font-family:var(--serif);font-size:clamp(1.6rem,4.4vw,3rem);line-height:1.1;word-break:break-word}.cta a{color:var(--acc);text-decoration-thickness:2px;text-underline-offset:6px}
+.soc{display:flex;gap:22px;margin-top:26px;flex-wrap:wrap}.soc a{text-decoration:none;border-bottom:1px solid var(--rule)}.soc a:hover{color:var(--acc)}
+.right{position:relative}.stick{position:sticky;top:calc(env(safe-area-inset-top,0px) + 54px);height:calc(100vh - 54px);display:flex;justify-content:center;align-items:flex-start;perspective:1000px}
+.swing{transform-origin:50% 0;width:min(300px,100%);will-change:transform;touch-action:pan-y}
+.strap{width:30px;height:clamp(80px,15vh,140px);margin:0 auto;background:var(--ink);color:var(--paper);overflow:hidden;position:relative}
+.strap span{position:absolute;left:50%;top:6px;writing-mode:vertical-rl;transform:translateX(-50%);font-family:var(--mono);font-size:.6rem;letter-spacing:.2em;white-space:nowrap}
+.clip{width:22px;height:20px;margin:0 auto;background:var(--mut);border-radius:0 0 4px 4px}
+.badge{position:relative;background:#f4efe4;color:#121110;border:1px solid #121110;border-radius:14px;padding:18px;box-shadow:14px 18px 0 rgba(18,17,16,.9);cursor:grab;user-select:none;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .15s}
+.badge:active{cursor:grabbing}
+.sheen{position:absolute;inset:0;border-radius:14px;background:radial-gradient(240px circle at var(--mx,50%) var(--my,30%),rgba(255,255,255,.55),transparent 60%);mix-blend-mode:soft-light;pointer-events:none}
+.hole{width:56px;height:9px;border-radius:9px;background:#121110;margin:0 auto 14px}
+.bh{display:flex;justify-content:space-between;margin-bottom:12px;color:#121110}.bh b{font-weight:500}
+.ph{width:100%;aspect-ratio:1/1.05;background:#d9d1bf;border:1px solid #121110;overflow:hidden;position:relative}
+.ph img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block;filter:grayscale(1) contrast(1.08);transition:filter .5s}.badge:hover .ph img,.badge:active .ph img{filter:none}
+.stamp{position:absolute;right:-6px;bottom:18px;transform:rotate(-12deg);border:2px solid #16a34a;color:#16a34a;padding:3px 10px;font-family:var(--mono);font-size:.66rem;letter-spacing:.16em;background:rgba(244,239,228,.85)}
+.bn{margin-top:12px;font-family:var(--serif);font-size:1.8rem;line-height:1}.bn small{display:block;font-family:var(--mono);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:#6d675c;margin-top:6px}
+.now{margin-top:14px;border-top:1px dashed #121110;padding-top:10px}.now .mono{color:#6d675c;font-size:.64rem}.now b{display:block;font-family:var(--serif);font-weight:400;font-size:1.35rem;line-height:1.15;min-height:2.3em}
+.bc{display:block;cursor:pointer;height:34px;margin-top:8px;background:repeating-linear-gradient(90deg,#121110 0 2px,transparent 2px 4px,#121110 4px 5px,transparent 5px 8px,#121110 8px 11px,transparent 11px 12px)}
+.bf{display:flex;justify-content:space-between;margin-top:6px;color:#6d675c;font-size:.62rem}
+.hint{text-align:center;color:var(--mut);margin-top:30px}
+.status{display:none;margin-top:22px;border-top:1px solid var(--rule)}
+.status div{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:10px 0;border-bottom:1px solid var(--soft)}
+.status .mono{color:var(--mut);font-size:.66rem}.status b{font-family:var(--serif);font-weight:400;font-size:1.2rem;text-align:right}
+@media(min-width:861px) and (min-height:940px){.status{display:block}}
+@media(min-width:861px) and (max-height:820px){.strap{height:64px}.ph{aspect-ratio:1/.82}.bn{font-size:1.5rem}.badge{padding:14px}.hint{margin-top:16px}}
+@media(max-width:860px){.layout{grid-template-columns:1fr;gap:0}.right{order:-1}.stick{position:relative;top:0;height:auto;padding:6px 0 24px}.strap{height:34px}.ph{aspect-ratio:4/3}.badge{box-shadow:8px 10px 0 rgba(18,17,16,.9)}.left section:first-child{min-height:auto;padding-top:34px}.left section{min-height:auto;padding:54px 0 28px}.intro{grid-template-columns:1fr}.row{grid-template-columns:44px 1fr;}.row .arr{display:none}.sk{grid-template-columns:1fr;gap:4px}.hint{margin-top:34px}}
+@media(prefers-reduced-motion:reduce){.mask>span{animation:none;transform:none}.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.top .dot{animation:none}}
+</style>
+</head>
+<body>
+<div id="sp"></div>
+<header class="top"><div><a class="l" href="#s0">Misgana Shimelis</a><a class="mono h" href="#s1">Work</a><a class="mono h" href="#s2">Experience</a><a class="mono h" href="#s3">Education</a><a class="mono" href="#s4"><span class="dot"></span>Contact</a></div></header>
+<div class="layout">
+<div class="left">
+<section id="s0" data-t="Cover" data-v="Software developer, open to work"><div>
+<div class="lab mono"><b>(00)</b><span>Portfolio — 2026</span></div>
+<h1><span class="mask"><span style="animation-delay:.05s">Misgana</span></span><span class="mask"><span style="animation-delay:.18s">Shimelis <em>builds</em></span></span><span class="mask"><span style="animation-delay:.31s">for the web.</span></span></h1>
+<div class="intro"><div><div class="mono">Currently</div><div class="ty" id="ty"></div></div>
+<p>Python and PHP developer, and a programming teacher. I build web applications, explain them clearly, and care about code other people can read.</p></div>
+<div class="btns"><a class="btn f" href="#s1">See the work</a><a class="btn" href="mailto:misganashimelis19@gmail.com">Email me</a><a class="btn d" href="cv.pdf" download>Download CV</a></div>
+</div></section>
+
+<section id="s1" data-t="Selected work" data-v="Eight projects"><div class="rv">
+<div class="lab mono"><b>(01)</b><span>Selected work</span></div><h2>Things I’ve <em>made.</em></h2>
+<a class="row" href="https://github.com/MisganaShimelis/AmaPro"><span class="k mono">01</span><div><h3>AmaPro</h3><p>A full affiliate-based e-commerce platform.</p><div class="tg mono">Python · Django</div></div><span class="arr">↗</span></a>
+<a class="row" href="https://github.com/MisganaShimelis/Django_CMS_System"><span class="k mono">02</span><div><h3>Django CMS System</h3><p>A content management system built with Django.</p><div class="tg mono">Python · Django</div></div><span class="arr">↗</span></a>
+<a class="row" href="https://github.com/MisganaShimelis/Adnavce_Ecommerce_System"><span class="k mono">03</span><div><h3>Advanced E-commerce System</h3><p>A complete online store system, not affiliate-based.</p><div class="tg mono">Python · Django</div></div><span class="arr">↗</span></a>
+<div class="row"><span class="k mono">04</span><div><h3>Telegram Image Generator</h3><p>A Telegram tool that creates custom images for any purpose.</p><div class="tg mono">Python · Telegram</div></div></div>
+<a class="row" href="https://t.me/digital_ocean38_Bot" target="_blank" rel="noopener"><span class="k mono">05</span><div><h3>Telegram Seller Bot</h3><p>A bot where sellers show product demos with prices and sell their real products.</p><div class="tg mono">Python · Telegram · Live demo</div></div><span class="arr">↗</span></a>
+<div class="row"><span class="k mono">06</span><div><h3>Betting Platform</h3><p>A full betting platform. Private client work, not on GitHub; contact me for details.</p><div class="tg mono">PHP · Laravel</div></div></div>
+<div class="row"><span class="k mono">07</span><div><h3>Mobile Betting App</h3><p>An Android app for mobile betting users.</p><div class="tg mono">Android</div></div></div>
+<div class="row"><span class="k mono">08 · Now</span><div><h3>Solo AI Model</h3><p>Currently developing a small AI model on my own.</p><div class="tg mono">In progress · AI</div></div></div>
+</div></section>
+
+<section id="skills" data-t="Toolbox" data-v="Python · Django · Laravel"><div class="rv">
+<div class="lab mono"><b>(02)</b><span>Toolbox</span></div>
+<div class="sk"><span class="mono">Backend</span><p>Python<i>/</i>Django<i>/</i>PHP<i>/</i>Laravel<i>/</i>REST</p></div>
+<div class="sk"><span class="mono">Frontend</span><p>HTML<i>/</i>CSS<i>/</i>JavaScript</p></div>
+<div class="sk"><span class="mono">Also</span><p>Git<i>/</i>Telegram bots<i>/</i>Android<i>/</i>AI programming<i>/</i>Prompt engineering<i>/</i>Teaching</p></div>
+</div></section>
+
+<section id="s2" data-t="Experience" data-v="Building and teaching since 2021"><div class="rv">
+<div class="lab mono"><b>(03)</b><span>Experience</span></div><h2>Where I’ve <em>worked.</em></h2>
+<div class="row"><span class="k mono">Now</span><div><h3>Freelance Developer</h3><p>Custom web applications for clients, built with PHP and Laravel.</p></div></div>
+<div class="row"><span class="k mono">2022 — 24</span><div><h3>Programming Instructor</h3><p>School of Tomorrow. Taught programming and guided students through hands-on projects.</p></div></div>
+<div class="row"><span class="k mono">2021 — 22</span><div><h3>Software Developer</h3><p>NGCS. Built and maintained web applications in PHP and Laravel.</p></div></div>
+</div></section>
+
+<section id="s3" data-t="Education" data-v="B.Sc. + two AI certificates"><div class="rv">
+<div class="lab mono"><b>(04)</b><span>Education</span></div><h2>What I’ve <em>studied.</em></h2>
+<div class="row"><span class="k mono">2021</span><div><h3>B.Sc. in Computer Science</h3><p>Software engineering, algorithms and web development.</p></div></div>
+<div class="row"><span class="k mono">Cert.</span><div><h3>AI Programming</h3><p>University of Helsinki.</p></div></div>
+<div class="row"><span class="k mono">Cert.</span><div><h3>AI Prompt Engineering</h3><p>Dubai Government.</p></div></div>
+<div class="row"><span class="k mono">Lang.</span><div><h3>Amharic, English</h3><p>Amharic native. English advanced.</p></div></div>
+</div></section>
+
+<section id="s4" data-t="Contact" data-v="Let’s talk"><div class="rv">
+<div class="lab mono"><b>(05)</b><span>Contact</span></div>
+<div class="cta">Have a role or a project? <a href="mailto:misganashimelis19@gmail.com">misganashimelis19@gmail.com</a></div>
+<div class="soc mono"><a href="cv.pdf" download>CV ↓</a><a href="https://github.com/MisganaShimelis">GitHub ↗</a><a href="https://www.linkedin.com/in/misgana-shimelis-718663370/">LinkedIn ↗</a></div>
+</div></section>
+</div>
+
+<aside class="right"><div class="stick"><div><div class="swing" id="sw">
+<div class="strap"><span>MISGANA · DEVELOPER · MISGANA · DEVELOPER</span></div><div class="clip"></div>
+<div class="badge" id="bd"><div class="sheen"></div><div class="hole"></div>
+<div class="bh mono"><b>Developer ID</b><span>MS—2026</span></div>
+<div class="ph"><img src="photo.jpg" alt="Portrait of Misgana Shimelis" width="640" height="672" decoding="async"><div class="stamp">OPEN TO WORK</div></div>
+<div class="bn">Misgana Shimelis<small>Software developer</small></div>
+<div class="now"><div class="mono">Now viewing <span id="bc2" style="float:right">01/05</span></div><b id="bv">Cover</b></div>
+<a class="bc" href="https://www.linkedin.com/in/misgana-shimelis-718663370/" target="_blank" rel="noopener" aria-label="Open LinkedIn profile"></a><div class="bf mono"><span>Tap barcode → LinkedIn</span><span>EN · AM</span></div>
+</div></div><div class="hint mono">Drag the badge</div>
+<div class="status"><div><span class="mono">Now building</span><b>A solo AI model</b></div><div><span class="mono">Built so far</span><b>8 projects</b></div><div><span class="mono">Also</span><b>Teaches programming</b></div></div></div></div></aside>
+</div>
+<script>
+(function(){
+var R=matchMedia("(prefers-reduced-motion: reduce)").matches;
+var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting)x.target.classList.add("on")})},{threshold:.1});
+document.querySelectorAll(".rv").forEach(function(n){io.observe(n)});
+var secs=[].slice.call(document.querySelectorAll(".left section")),bv=document.getElementById("bv"),bc=document.getElementById("bc2");
+function set(i){bv.textContent=secs[i].dataset.v;bc.textContent="0"+(i+1)+"/0"+secs.length}
+var so=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting)set(secs.indexOf(x.target))})},{rootMargin:"-45% 0px -45% 0px"});
+secs.forEach(function(s){so.observe(s)});set(0);
+var sp=document.getElementById("sp");
+addEventListener("scroll",function(){var h=document.documentElement;sp.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+"%"},{passive:true});
+var ty=document.getElementById("ty"),roles=["Software developer","Python & Django","Laravel & PHP","Programming instructor"],ri=0,ci=0,del=false;
+function tick(){var w=roles[ri];if(R){ty.textContent=w;return}ci+=del?-1:1;ty.textContent=w.slice(0,ci);var d=del?30:70;if(!del&&ci===w.length){del=true;d=1500}else if(del&&ci===0){del=false;ri=(ri+1)%roles.length;d=280}setTimeout(tick,d)}tick();
+var sw=document.getElementById("sw"),bd=document.getElementById("bd"),ang=R?0:16,vel=0,drag=false,lastA=0;
+function frame(t){if(!drag){vel+=-0.012*ang-0.048*vel+(R?0:Math.sin(t/1700)*0.01);vel*=.985;ang+=vel}sw.style.transform="rotate("+ang.toFixed(2)+"deg)";requestAnimationFrame(frame)}requestAnimationFrame(frame);
+function aim(e){var r=sw.getBoundingClientRect(),dx=e.clientX-(r.left+r.width/2),dy=Math.max(e.clientY-r.top,40),a=-Math.atan2(dx,dy)*180/Math.PI;a=Math.max(-55,Math.min(55,a));vel=a-lastA;lastA=a;ang=a}
+bd.addEventListener("pointerdown",function(e){if(e.target.closest("a"))return;drag=true;lastA=ang;bd.setPointerCapture(e.pointerId);aim(e)});
+bd.addEventListener("pointermove",function(e){if(drag)aim(e);var r=bd.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;bd.style.setProperty("--mx",x*100+"%");bd.style.setProperty("--my",y*100+"%");if(!R){bd.style.setProperty("--ry",((x-.5)*14)+"deg");bd.style.setProperty("--rx",((.5-y)*14)+"deg")}});
+function up(){drag=false}bd.addEventListener("pointerup",up);bd.addEventListener("pointercancel",up);
+bd.addEventListener("pointerleave",function(){bd.style.setProperty("--rx","0deg");bd.style.setProperty("--ry","0deg")});
+})();
+</script>
+</body>
+</html>
